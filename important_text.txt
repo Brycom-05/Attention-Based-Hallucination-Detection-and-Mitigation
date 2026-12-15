@@ -1,0 +1,19 @@
+Epoch 35/80
+  [train] dist=Counter({1: 1630, 0: 758})
+
+  [val] dist=Counter({1: 510, 0: 87})
+  Confusion matrix:
+[[ 30  60]
+ [ 57 450]]
+  Classification report:
+              precision    recall  f1-score   support
+
+   incorrect       0.34      0.33      0.34        90
+     correct       0.88      0.89      0.88       507
+
+    accuracy                           0.80       597
+   macro avg       0.61      0.61      0.61       597
+weighted avg       0.80      0.80      0.80       597
+
+  train_loss=0.0848  train_acc=68.4%  val_loss=0.0858  val_acc=80.4%  macro_f1=0.6120  lr=5.53e-05
+Saved (macro_f1=0.6120)
